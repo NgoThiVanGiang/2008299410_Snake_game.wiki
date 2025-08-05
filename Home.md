@@ -8,8 +8,7 @@ Chào mừng đến với dự án **Snake Game** của nhóm 7! Đây là một
 - Tạo nền tảng để mở rộng thêm các tính năng thú vị (chướng ngại vật, nhiều cấp độ, v.v.).
 
 ## 💻 Công nghệ sử dụng
-- Ngôn ngữ: Python / JavaScript / C++ (tuỳ phiên bản)
-- Giao diện: Pygame / Canvas / SDL / Terminal
+- Ngôn ngữ: C++
 
 ## 📦 Kho lưu trữ
 Repo chính: [GitHub Link](https://github.com/NgoThiVanGiang/2008299410_Snake_game)
