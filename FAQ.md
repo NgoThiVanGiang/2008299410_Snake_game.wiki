@@ -2,7 +2,7 @@
 
 ### Game có chạy trên điện thoại không?
 
-Chạy được nếu bạn dùng phiên bản JavaScript, chỉ cần mở trình duyệt.
+Phiên bản hiện tại mới chỉ chạy được trên máy tính
 
 ### Sao rắn tự nhiên dừng lại?
 
