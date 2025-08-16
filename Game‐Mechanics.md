@@ -1,26 +1,23 @@
-## 🎮 `Game-Mechanics.md`
+# 🎮🐍 Game Mechanics
 
-```markdown
-# 🎮 Cơ chế Game
+## 📜 Rules
 
-## Luật chơi
+- The player controls the snake to move around the screen.  
+- When the snake eats food, it grows longer.  
+- If the snake hits a wall or itself → game over.
 
-- Người chơi điều khiển con rắn di chuyển quanh màn hình.
-- Khi rắn ăn thức ăn, nó sẽ dài ra.
-- Nếu rắn đụng vào tường hoặc chính nó → thua cuộc.
+## 🎯🕹 Controls
 
-## Điều khiển
+- Arrow keys ↑ ↓ ← → or WASD  
+- (Mobile) Swipe to move
 
-- Mũi tên ↑ ↓ ← → hoặc WASD
-- (Mobile) Vuốt để di chuyển
+## ⚡🏆 Speed & Scoring
 
-## Tốc độ & điểm số
+- The snake’s speed increases as the score goes up  
+- Each food eaten = +1 point
 
-- Tốc độ rắn tăng dần theo điểm
-- Mỗi lần ăn = +1 điểm
+## ❌💀 Game Over Conditions
 
-## Kết thúc game
-
-- Game over khi:
-  - Đụng tường
-  - Đụng chính thân rắn
+- The game ends when:
+  - Hitting a wall
+  - Hitting the snake’s own body
