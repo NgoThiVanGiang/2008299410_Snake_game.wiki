@@ -1,20 +1,21 @@
 # 🐍 Snake Game
 
-Chào mừng đến với dự án **Snake Game** của nhóm 7! Đây là một trò chơi cổ điển được viết lại với công nghệ hiện đại nhằm mục đích học tập, giải trí và mở rộng.
+Welcome to **Snake Game** by Team 7!  
+This is a classic game rewritten with modern technology for learning, entertainment, and future expansion.
 
-## 🎯 Mục tiêu
-- Tái hiện gameplay của trò chơi rắn săn mồi truyền thống.
-- Viết mã rõ ràng, dễ hiểu cho người mới học lập trình.
-- Tạo nền tảng để mở rộng thêm các tính năng thú vị (chướng ngại vật, nhiều cấp độ, v.v.).
+## 🎯 Objectives
+- Recreate the gameplay of the traditional Snake game.  
+- Write clear, beginner-friendly code for those new to programming.  
+- Build a foundation for adding exciting features (obstacles, multiple levels, etc.).
 
-## 💻 Công nghệ sử dụng
-- Ngôn ngữ: C++
+## 💻 Technology Used
+- Language: C++
 
-## 📦 Kho lưu trữ
-Repo chính: [GitHub Link](https://github.com/NgoThiVanGiang/2008299410_Snake_game)
+## 📦 Repository
+Main repo: [GitHub Link](https://github.com/NgoThiVanGiang/2008299410_Snake_game)
 
-## 📚 Wiki này sẽ giúp bạn:
-- Bắt đầu với project
-- Hiểu cơ chế hoạt động của game
-- Đọc hiểu kiến trúc mã nguồn
-- Góp phần phát triển dự án
+## 📚 This wiki will help you:
+- Get started with the project  
+- Understand the game mechanics  
+- Read and understand the source code architecture  
+- Contribute to the development of the project  
