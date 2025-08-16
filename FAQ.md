@@ -1,13 +1,10 @@
-# ❓ Câu hỏi thường gặp
+# ❓ Frequently Asked Questions
 
-### Game có chạy trên điện thoại không?
+### 📱 Does the game run on mobile?
+The current version only runs on desktop computers.
 
-Phiên bản hiện tại mới chỉ chạy được trên máy tính
+### 🐍⛔ Why does the snake suddenly stop?
+You likely collided with a wall or the snake’s body → game over.
 
-### Sao rắn tự nhiên dừng lại?
-
-Có thể do bạn va chạm vào tường hoặc thân rắn → game over.
-
-### Làm sao để thêm âm thanh?
-
-Bạn có thể mở rộng `game.py` để tích hợp thư viện âm thanh như `pygame.mixer` hoặc `Howler.js` nếu là JS.
+### 🔊🎵 How do I add sound?
+You can extend `game.py` to integrate an audio library such as `pygame.mixer`, or use `Howler.js` if you’re building with JavaScript.
